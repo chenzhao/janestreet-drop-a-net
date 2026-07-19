@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Inputs are intentionally not versioned.
+pieces/
+historical_data.csv
+
+# Generated outputs.
+logs/
+logs_remote/
+runs/
+runs_remote/
+
+# Checkpoints and large tensors.
+*.pth
+*.pt
+*.ckpt
